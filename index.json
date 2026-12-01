@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": 1795878680,
+  "generated_at": 1796133058,
   "categories": [
     {
       "id": "planning",
@@ -29,8 +29,9 @@
       "title": "Idea Build",
       "summary": "Turns a rough idea into a clear brief for Nayo, with a few quick questions.",
       "author": "Araniko team",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "icon": "Idea01Icon",
+      "color": "#4f8ff7",
       "category": "planning",
       "needs": {
         "araniko": ">=2.21.0"
@@ -51,7 +52,7 @@
         "ask": true
       },
       "repo": "subiixu/idea-build",
-      "commit": "d2399efcc52c2914e9fd0335c6510bc590921b3f",
+      "commit": "87bf90883de569b19d586605b02e64b8e610e2a2",
       "path": "."
     },
     {
@@ -140,8 +141,9 @@
       "title": "Shout",
       "summary": "Turns a finished feature into posts, store text and screenshots to share",
       "author": "Araniko team",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "icon": "Megaphone01Icon",
+      "color": "#ec5fa0",
       "category": "shipping",
       "needs": {
         "araniko": ">=2.21.0"
@@ -241,7 +243,7 @@
         "files": "read"
       },
       "repo": "subiixu/shout",
-      "commit": "654716f12f45c8e0707eebc2ed56111df0842bab",
+      "commit": "4fcbdcc2ae317e513dfe76438436580a58618ab2",
       "path": "."
     },
     {
