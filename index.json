@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": 1796133058,
+  "generated_at": 1796783340,
   "categories": [
     {
       "id": "planning",
@@ -24,6 +24,36 @@
     }
   ],
   "plugins": [
+    {
+      "name": "anti-slop-ui",
+      "title": "Anti Slop UI",
+      "summary": "Sets UI rules for the project, finds AI-looking UI and shows each fix before you agree",
+      "author": "Araniko team",
+      "version": "0.1.0",
+      "icon": "BrushCleaningIcon",
+      "logo": "logo.png",
+      "category": "feedback-testing",
+      "needs": {
+        "araniko": ">=2.21.0"
+      },
+      "screens": [
+        {
+          "id": "review",
+          "place": "project-tab",
+          "title": "Anti Slop UI",
+          "icon": "BrushCleaningIcon",
+          "entry": "screens/anti-slop-ui/index.html"
+        }
+      ],
+      "can": {
+        "send_briefs": true,
+        "storage": true,
+        "files": "read"
+      },
+      "repo": "subiixu/anti-slop-ui",
+      "commit": "e620dd08f5a6c83aee91f5d6d6906a788fd00b91",
+      "path": "."
+    },
     {
       "name": "idea-build",
       "title": "Idea Build",
